@@ -14,6 +14,23 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AppCompat.Light.NoActionBar">
         <activity
+            android:name=".LandingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AnimalDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AnimalEditActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".SafariMapActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ContactActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
             android:name=".GPSActivity"
             android:exported="false" />
         <activity

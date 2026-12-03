@@ -7,4 +7,14 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- צבעי הספארי (לפי המפה) -->
+    <color name="safari_green">#2E7D4F</color>
+    <color name="safari_green_light">#6CC08B</color>
+    <color name="safari_brown">#6B2B1A</color>
+    <color name="safari_sand">#FBF7EF</color>
+    <color name="safari_text">#2B2118</color>
+    <color name="safari_text_muted">#6E6358</color>
+    <color name="safari_card">#FFFFFF</color>
+    <color name="safari_divider">#E8E0D2</color>
 </resources>
