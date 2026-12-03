@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- רקע לרשימה נפתחת (Spinner): כמו שדה טקסט, עם חץ בצד -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_input" />
+    <item
+        android:width="24dp"
+        android:height="24dp"
+        android:end="14dp"
+        android:gravity="center_vertical|end">
+        <vector
+            android:width="24dp"
+            android:height="24dp"
+            android:viewportWidth="24"
+            android:viewportHeight="24">
+            <path
+                android:fillColor="@color/safari_text_muted"
+                android:pathData="M7,10l5,5 5,-5z" />
+        </vector>
+    </item>
+</layer-list>

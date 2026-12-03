@@ -8,4 +8,144 @@
     <string name="register">Register</string>
     <string name="login_link">Already have an account? Login</string>
     <string name="full_name_hint">Full Name</string>
+
+    <!-- דף נחיתה -->
+    <string name="landing_title">ספארי רמת גן</string>
+    <string name="landing_subtitle">ברוכים הבאים! גלו את החיות ואת אזורי הספארי</string>
+    <string name="open_map">למפת הספארי</string>
+    <string name="zones_title">אזורי הספארי</string>
+    <string name="animals_title">החיות שלנו</string>
+    <string name="all_zones">הכול</string>
+    <string name="animals_count">%1$d חיות</string>
+    <string name="exhibit_number">חצר %1$d במפה</string>
+    <string name="logo_description">לוגו הספארי</string>
+    <string name="animal_image_description">תמונה של %1$s</string>
+
+    <!-- מסך חיה -->
+    <string name="about_title">קצת עליי</string>
+    <string name="diet_label">מה אני אוכל</string>
+    <string name="lifespan_label">תוחלת חיים</string>
+    <string name="location_label">איפה אני בספארי</string>
+    <string name="class_label">מחלקה</string>
+    <string name="habitat_label">בית גידול</string>
+    <string name="activity_label">שעות פעילות</string>
+    <string name="social_label">מבנה חברתי</string>
+    <string name="status_label">מצב שימור</string>
+    <string name="location_unknown">המיקום בספארי עוד לא עודכן</string>
+    <string name="card_article">הכירו אותי</string>
+    <string name="article_physical">תיאור פיזי</string>
+    <string name="article_reproduction">רבייה</string>
+    <string name="article_behavior">התנהגות</string>
+    <string name="article_wild">מה קורה בטבע?</string>
+    <string name="article_safari">בספארי</string>
+    <string name="card_location">איפה אני בספארי</string>
+    <string name="card_id">תעודת זהות</string>
+    <string name="card_nature">בטבע</string>
+    <string name="breeding_program_note">המין משתתף בתוכנית הרבייה האירופית למינים בסכנת הכחדה</string>
+    <string name="fun_fact_label">הידעת?</string>
+    <string name="show_on_map">הצג במפה</string>
+    <string name="back">חזרה</string>
+    <string name="edit">עריכה</string>
+    <string name="contact_us">צור קשר</string>
+
+    <!-- מסך עריכת חיה -->
+    <string name="edit_animal_title">עריכת %1$s</string>
+    <string name="edit_animal_subtitle">השינויים נשמרים במכשיר הזה בלבד</string>
+    <string name="field_name">שם החיה</string>
+    <string name="field_english">שם באנגלית</string>
+    <string name="field_scientific">שם מדעי</string>
+    <string name="field_class">מחלקה (יונקים, עופות, זוחלים...)</string>
+    <string name="field_habitat">בית גידול</string>
+    <string name="field_activity">שעות פעילות</string>
+    <string name="field_social">מבנה חברתי</string>
+    <string name="field_status">מצב שימור</string>
+    <string name="no_zone">ללא אזור</string>
+    <string name="field_order">סדרה</string>
+    <string name="field_family">משפחה</string>
+    <string name="field_adult_weight">משקל</string>
+    <string name="field_maturity">גיל בגרות מינית</string>
+    <string name="field_gestation">משך הריון</string>
+    <string name="field_litter">גודל השגר</string>
+    <string name="field_birth_weight">משקל בלידה</string>
+    <string name="field_weaning">גיל גמילה</string>
+    <string name="field_incubation">זמן דגירה</string>
+    <string name="field_clutch">גודל תטולה</string>
+    <string name="field_fledging">פריחה מהקן</string>
+    <string name="field_distribution">תפוצה</string>
+    <string name="field_breeding_program">משתתף בתוכנית הרבייה האירופית למינים בסכנה</string>
+    <string name="field_zone">אזור בספארי</string>
+    <string name="field_exhibit">מספר החצר במפה</string>
+    <string name="field_exhibit_hint">0 = אין מספר במפה</string>
+    <string name="field_short">תיאור קצר (מוצג ברשימה)</string>
+    <string name="field_description">קצת עליי</string>
+    <string name="field_diet">מה אני אוכל</string>
+    <string name="field_lifespan">תוחלת חיים</string>
+    <string name="field_fun_fact">הידעת?</string>
+    <string name="save">שמירה</string>
+    <string name="cancel">ביטול</string>
+    <string name="reset_to_original">שחזור המידע המקורי</string>
+    <string name="error_required">שדה חובה</string>
+    <string name="error_exhibit">יש להזין מספר שלם (0 ומעלה)</string>
+    <string name="saved_toast">השינויים נשמרו</string>
+    <string name="reset_confirm_title">לשחזר את המידע המקורי?</string>
+    <string name="reset_confirm_message">כל השינויים שעשיתם ב%1$s יימחקו.</string>
+    <string name="reset_confirm_ok">שחזור</string>
+    <string name="reset_toast">המידע המקורי שוחזר</string>
+    <string name="discard_title">לצאת בלי לשמור?</string>
+    <string name="discard_message">השינויים שלא נשמרו יאבדו.</string>
+    <string name="discard_ok">יציאה</string>
+    <string name="keep_editing">המשך עריכה</string>
+
+    <!-- צור קשר -->
+    <string name="contact_title">צור קשר</string>
+    <string name="contact_subtitle">נשמח לעזור! אפשר להתקשר, לנווט אלינו או להשאיר פנייה</string>
+    <string name="contact_phone_label">טלפון</string>
+    <string name="contact_phone" translatable="false">03-6320222</string>
+    <string name="contact_phone_service">מוקד טלפוני - שלוחה 3</string>
+    <string name="contact_fax_label">פקס</string>
+    <string name="contact_fax" translatable="false">03-6305303</string>
+    <string name="contact_navigation_label">ניווט לספארי</string>
+    <string name="contact_navigation_value">בוויז חפשו \"ספארי\"</string>
+    <string name="contact_address_label">כתובת למשלוח דואר</string>
+    <string name="contact_address">ת.ד. 1272, רמת גן 5211301</string>
+    <!-- כתובת המייל שאליה נשלחות פניות מהטופס. אם ריקה - הפנייה נשלחת דרך "שיתוף" -->
+    <string name="contact_email" translatable="false"></string>
+    <string name="hours_title">שעות פתיחה - %1$s</string>
+    <string name="hours_row">%1$s: כניסה %2$s · סגירת קופות %3$s · סגירת הגן %4$s</string>
+    <string name="hours_note">שעות הפעילות עשויות להשתנות - מומלץ להתקשר ולוודא לפני ההגעה.</string>
+    <string name="hours_show_all">שעות לפי חודש</string>
+    <string name="hours_hide_all">הסתרה</string>
+    <string name="contact_form_title">השאירו פנייה</string>
+    <string name="contact_name">שם מלא</string>
+    <string name="contact_reply_email">דוא\"ל לחזרה (לא חובה)</string>
+    <string name="contact_subject">נושא</string>
+    <string name="contact_message">ההודעה שלכם</string>
+    <string name="contact_send">שליחה</string>
+    <string name="contact_mail_subject">נושא: %1$s</string>
+    <string name="contact_mail_body">%1$s\n\n—\nשם: %2$s\nדוא\"ל לחזרה: %3$s</string>
+    <string name="contact_error_email">כתובת דוא\"ל לא תקינה</string>
+    <string name="contact_no_app">לא נמצאה אפליקציה מתאימה במכשיר</string>
+    <string name="contact_subjects_general">מידע על שעות פעילות ומחירים</string>
+    <string name="contact_subjects_tickets">מנויים</string>
+    <string name="contact_subjects_groups">סיורים מודרכים</string>
+    <string name="contact_subjects_feedback">פניות הציבור</string>
+    <string name="contact_subjects_birthdays">ימי הולדת</string>
+    <string name="contact_subjects_access">נגישות</string>
+    <string name="contact_subjects_other">אחר</string>
+    <string name="contact_action_call">התקשרו</string>
+    <string name="contact_action_navigate">ניווט</string>
+
+    <!-- מפת הספארי -->
+    <string name="map_title">מפת הספארי</string>
+    <string name="map_tab_zoo">גן החיות</string>
+    <string name="map_tab_park">השטח האפריקני</string>
+    <string name="map_whole">כל המפה</string>
+    <string name="map_loading">טוען את המפה…</string>
+    <string name="map_error">המפה לא נמצאה באפליקציה.</string>
+    <string name="map_retry">נסו שוב</string>
+    <string name="map_hint">צביטה להגדלה · לחיצה כפולה לזום</string>
+    <string name="map_navigate">ניווט לספארי</string>
+    <string name="map_my_location">המיקום שלי (GPS)</string>
+    <string name="map_location_exhibit">חצר %1$d · %2$s</string>
+    <string name="map_navigation_query">ספארי רמת גן</string>
 </resources>

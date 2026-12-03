@@ -28,7 +28,7 @@ public class LoginActivity extends AppCompatActivity {
 
         button = findViewById(R.id.button);
         button.setOnClickListener(v -> {
-            Intent it1 = new Intent(LoginActivity.this, GPSActivity.class);
+            Intent it1 = new Intent(LoginActivity.this, LandingActivity.class);
             startActivity(it1);
             finish();
         });
